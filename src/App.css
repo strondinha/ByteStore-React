@@ -1,0 +1,477 @@
+#root {
+  min-height: 100vh;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecalho {
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 78% 10%, rgba(86, 111, 230, 0.34), transparent 28%),
+    linear-gradient(115deg, #101827 0%, #18243b 58%, #202e4b 100%);
+  padding: 24px 24px 52px;
+}
+
+.cabecalho-conteudo,
+.conteudo,
+.rodape-conteudo,
+.rodape-final {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.cabecalho-conteudo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.marca-icone {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  color: #ffffff;
+  background: #647cf0;
+  font-size: 19px;
+}
+
+.marca-destaque {
+  color: #8ea0ff;
+}
+
+.cabecalho-descricao {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.status-loja {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #aab8d4;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.status-ponto,
+.estoque-ponto {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6ee7b7;
+}
+
+.cabecalho-descricao h1 {
+  margin: 13px 0 5px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(34px, 5vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.cabecalho-descricao p {
+  margin: 0;
+  color: #c1cbe0;
+  font-size: 15px;
+}
+
+.cabecalho-selo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 3px;
+  color: #b8c4e0;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.selo-icone {
+  color: #91a2ff;
+  font-size: 25px;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 0 24px 64px;
+}
+
+.apresentacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: -1px;
+  padding: 35px 40px;
+  border: 1px solid #e8ebf2;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(25, 39, 69, 0.06);
+}
+
+.sobretitulo,
+.detalhe-legenda {
+  color: #7a8498;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.apresentacao h2,
+.secao-cabecalho h2 {
+  margin: 8px 0;
+  color: #182235;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(21px, 3vw, 27px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.apresentacao p {
+  max-width: 590px;
+  margin: 0;
+  color: #727d91;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.resumo-catalogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+  padding: 13px 17px;
+  border-radius: 13px;
+  background: #f1f3ff;
+}
+
+.resumo-numero {
+  color: #536be0;
+  font-family: "Manrope", sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.resumo-legenda {
+  color: #66718a;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.secao-produtos {
+  padding-top: 48px;
+}
+
+.secao-cabecalho {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.secao-cabecalho h2 {
+  margin-bottom: 0;
+  font-size: 23px;
+}
+
+.contador-produtos {
+  padding: 7px 12px;
+  border: 1px solid #e2e6ef;
+  border-radius: 20px;
+  color: #707b90;
+  background: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.produto-card {
+  overflow: hidden;
+  border: 1px solid #e8ebf1;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(25, 39, 69, 0.035);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.produto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(25, 39, 69, 0.09);
+}
+
+.produto-visual {
+  position: relative;
+  display: grid;
+  min-height: 154px;
+  place-items: center;
+  overflow: hidden;
+}
+
+.produto-visual::before,
+.produto-visual::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+}
+
+.produto-visual::before {
+  width: 175px;
+  height: 175px;
+}
+
+.produto-visual::after {
+  width: 125px;
+  height: 125px;
+}
+
+.produto-simbolo {
+  z-index: 1;
+  font-size: 55px;
+  filter: drop-shadow(0 8px 10px rgba(25, 39, 69, 0.13));
+}
+
+.produto-categoria {
+  position: absolute;
+  right: 12px;
+  bottom: 11px;
+  z-index: 2;
+  padding: 5px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 20px;
+  color: #26334a;
+  background: rgba(255, 255, 255, 0.76);
+  font-size: 9px;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+}
+
+.visual-azul { background: linear-gradient(135deg, #dce9ff, #a9c4f4); }
+.visual-roxo { background: linear-gradient(135deg, #eee3ff, #c9b4f4); }
+.visual-laranja { background: linear-gradient(135deg, #ffeadb, #f4c49d); }
+.visual-verde { background: linear-gradient(135deg, #d9f4e9, #a8dfc9); }
+.visual-rosa { background: linear-gradient(135deg, #ffe3ed, #f1b8cf); }
+.visual-ciano { background: linear-gradient(135deg, #d8f3f5, #a8dfe5); }
+
+.produto-informacoes {
+  padding: 17px 17px 18px;
+}
+
+.produto-informacoes h3 {
+  margin: 0 0 6px;
+  color: #202b40;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.produto-descricao {
+  min-height: 37px;
+  margin: 0;
+  color: #7b8495;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.produto-detalhes {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #eef0f4;
+}
+
+.produto-detalhes > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.produto-preco {
+  color: #536be0;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.estoque {
+  align-items: flex-end;
+}
+
+.estoque-disponivel,
+.estoque-esgotado {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #399b75;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.estoque-disponivel .estoque-ponto {
+  width: 6px;
+  height: 6px;
+  background: #42bd8b;
+}
+
+.estoque-esgotado {
+  color: #c46a72;
+}
+
+.estoque-esgotado .estoque-ponto {
+  background: #dc8188;
+}
+
+.rodape {
+  margin-top: auto;
+  padding: 30px 24px 18px;
+  color: #c0c9da;
+  background: #111a2a;
+}
+
+.rodape-conteudo {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 25px;
+}
+
+.marca-rodape {
+  font-size: 17px;
+}
+
+.marca-rodape .marca-icone {
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+}
+
+.rodape-conteudo > div:first-child > p {
+  margin: 11px 0 0;
+  color: #8f9bb1;
+  font-size: 11px;
+}
+
+.integrantes {
+  text-align: right;
+}
+
+.integrantes .detalhe-legenda {
+  color: #8290a9;
+}
+
+.integrantes p {
+  margin: 6px 0 0;
+  color: #e0e6f0;
+  font-size: 11px;
+}
+
+.rodape-final {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 15px;
+  border-top: 1px solid #293449;
+  color: #77849b;
+  font-size: 10px;
+}
+
+@media (max-width: 800px) {
+  .grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cabecalho-selo {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .cabecalho {
+    padding: 20px 18px 42px;
+  }
+
+  .cabecalho-conteudo {
+    justify-content: center;
+  }
+
+  .cabecalho-conteudo > .marca {
+    display: none;
+  }
+
+  .cabecalho-descricao {
+    margin-top: 14px;
+  }
+
+  .conteudo {
+    padding: 0 16px 42px;
+  }
+
+  .apresentacao {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px 22px;
+  }
+
+  .resumo-catalogo {
+    min-width: 0;
+  }
+
+  .secao-produtos {
+    padding-top: 36px;
+  }
+
+  .grade-produtos {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .produto-visual {
+    min-height: 145px;
+  }
+
+  .rodape {
+    padding: 26px 18px 16px;
+  }
+
+  .rodape-conteudo {
+    flex-direction: column;
+  }
+
+  .integrantes {
+    text-align: left;
+  }
+
+  .rodape-final {
+    font-size: 9px;
+  }
+}
